@@ -262,14 +262,6 @@ else:
     print("Tidak ditemukan jalur.")
 
 
-optimal_path_astar, total_cost_astar = a_star(graf_biaya, start_node, goal_node, h)
-print("\n=== HASIL A* ===")
-if optimal_path_astar:
-    print(f"Jalur optimal: {' -> '.join(optimal_path_astar)}")
-    print(f"Total step cost: {total_cost_astar:.3f}")
-else:
-    print("Tidak ditemukan jalur.")
-
 optimal_path_ida, total_cost_ida = ida_star(graf_biaya, start_node, goal_node, h)
 
 print("\n=== HASIL IDA* ===")
